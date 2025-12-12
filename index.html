@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPortfolio | Кирилл</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#projects">Достижения</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+
+
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Измайлов <span class="highlight">Кирилл</span></h1>
+                <p class="subtitle">Ученик 10 класса, начинающий веб-разработчик</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">Мои проекты</a>
+                    <a href="#contact" class="btn secondary">Связаться</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image">
+    			<img src="хомяк.jpg" alt="Кирилл" class="profile-photo">
+		</div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">Привет! Я <span class="highlight">Кирилл</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Я учусь в 10 IT-классе. Занимаюсь разработкой веб-сайтов.</p>
+                    <p>Увлекаюсь различными видами спорта и олимпиадным программированием...</p>
+                    <p>Раньше занимался изучением ML и анализа данных.</p>
+                    
+                    <h3>Навыки и интересы</h3>
+                    <div class="skills">
+                        <span class="skill-tag">HTML & CSS</span>
+                        <span class="skill-tag">Data Analysis</span>
+                        <span class="skill-tag">Python & C++</span>
+                        <span class="skill-tag">Machine Learning</span>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">3+</div>
+                        <div class="stat-text">Года в программировании</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">7+</div>
+                        <div class="stat-text">Завершённых проектов</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-text">Гениальных идей</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Достижения и <span class="highlight">проекты</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fab fa-telegram"></i>
+                    </div>
+                    <h3>Классификатор новостных статей</h3>
+                    <p>Обучил модель на Python, которая автоматически распределяет новостные статьи по категориям (спорт, политика, технологии) с точностью 92%. Использовал библиотеки для NLP и методы векторизации текста.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Telegram API</span>
+                        <span>Игры</span>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Решение 250+ задач на платформе LeetCode</h3>
+                    <p>Систематически отрабатываю алгоритмы. Уверенно решаю задачи уровня medium</p>
+                    <div class="project-tags">
+                        <span>Структуры данных</span>
+                        <span>Алгоритмы</span>
+                        <span>С++ & Python</span>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Персональный портфель на Next.js</h3>
+                    <p>Создал адаптивное и производительное веб-приложение-портфолио с использованием современных технологий (React, Next.js 14, Framer Motion). Реализовал темную/светлую тему, динамическую загрузку проектов и SEO-оптимизацию.</p>
+                    <div class="project-tags">
+                        <span>Full-Stack</span>
+                        <span>REST API</span>
+                        <span>Tailwind CSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:zwatexop@gmail.com">zwatexop@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Телефон</h3>
+                            <a href="tel:+79264192669">+7 926 419 26 69</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-note">
+                        <p><i class="fas fa-clock"></i> Обычно отвечаю в течение 24 часов</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Напишите мне</h3>
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Ваш email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Ваше сообщение" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">MyPortfolio</div>
+                <p>© 2025 Кирилл. Все права защищены.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
